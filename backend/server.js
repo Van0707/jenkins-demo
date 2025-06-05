@@ -26,4 +26,4 @@ app.post('/login', (req, res) => {
 const PORT = process.env.PORT || 3001; // Ganti dengan port lain jika 3000 sudah digunakan
 app.listen(PORT, () => {
     console.log(`Server berjalan di http://localhost:${PORT}`);
-});
+});  
